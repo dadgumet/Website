@@ -66,6 +66,12 @@ const videosData = {
                 videos: [
                     { id: 'ep10', title: 'Red Leader', stream: 'https://assets.biblebarnyard.com/series/MisfitGrotto/10_s.mp4', download: 'https://assets.biblebarnyard.com/series/AMisfitGrotto/10_d.mp4' },
                                    ]
+            },
+            'Episode 11': {
+                emoji: '💠',
+                videos: [
+                    { id: 'ep11', title: 'Bye Bye!', stream: 'https://assets.biblebarnyard.com/series/MisfitGrotto/11_s.mp4', download: 'https://assets.biblebarnyard.com/series/AMisfitGrotto/11_d.mp4' },
+                                   ]
             }
         }
     }
@@ -78,8 +84,8 @@ const videosData = {
 // above with its real entry).
 const upcomingRelease = {
     enabled: true,
-    episode: 'Episode 11',
-    date: '30NOV26'
+    episode: 'Episode 12',
+    date: '07DEC26'
 };
 
 // Generate video map for quick lookups
