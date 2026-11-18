@@ -64,13 +64,19 @@ const videosData = {
             'Episode 10': {
                 emoji: '💠',
                 videos: [
-                    { id: 'ep10', title: 'Red Leader', stream: 'https://assets.biblebarnyard.com/series/MisfitGrotto/10_s.mp4', download: 'https://assets.biblebarnyard.com/series/AMisfitGrotto/10_d.mp4' },
+                    { id: 'ep10', title: 'Red Leader', stream: 'https://assets.biblebarnyard.com/series/MisfitGrotto/10_s.mp4', download: 'https://assets.biblebarnyard.com/series/MisfitGrotto/10_d.mp4' },
                                    ]
             },
             'Episode 11': {
                 emoji: '💠',
                 videos: [
-                    { id: 'ep11', title: 'Bye Bye!', stream: 'https://assets.biblebarnyard.com/series/MisfitGrotto/11_s.mp4', download: 'https://assets.biblebarnyard.com/series/AMisfitGrotto/11_d.mp4' },
+                    { id: 'ep11', title: 'Bye Bye!', stream: 'https://assets.biblebarnyard.com/series/MisfitGrotto/11_s.mp4', download: 'https://assets.biblebarnyard.com/series/MisfitGrotto/11_d.mp4' },
+                                   ]
+            },
+            'Episode 12': {
+                emoji: '💠',
+                videos: [
+                    { id: 'ep12', title: 'Thudalicious', stream: 'https://assets.biblebarnyard.com/series/MisfitGrotto/12_s.mp4', download: 'https://assets.biblebarnyard.com/series/MisfitGrotto/12_d.mp4' },
                                    ]
             }
         }
@@ -84,7 +90,7 @@ const videosData = {
 // above with its real entry).
 const upcomingRelease = {
     enabled: true,
-    episode: 'Episode 12',
+    episode: 'Episode 13',
     date: '07DEC26'
 };
 
