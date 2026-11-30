@@ -78,6 +78,12 @@ const videosData = {
                 videos: [
                     { id: 'ep12', title: 'Thudalicious', stream: 'https://assets.biblebarnyard.com/series/MisfitGrotto/12_s.mp4', download: 'https://assets.biblebarnyard.com/series/MisfitGrotto/12_d.mp4' },
                                    ]
+            },
+            'Episode 13': {
+                emoji: '💠',
+                videos: [
+                    { id: 'ep13', title: 'Yellow Troubles', stream: 'https://assets.biblebarnyard.com/series/MisfitGrotto/13_s.mp4', download: 'https://assets.biblebarnyard.com/series/MisfitGrotto/13_d.mp4' },
+                                   ]
             }
         }
     }
@@ -90,8 +96,8 @@ const videosData = {
 // above with its real entry).
 const upcomingRelease = {
     enabled: true,
-    episode: 'Episode 13',
-    date: '07DEC26'
+    episode: 'Episode 14',
+    date: '21DEC26'
 };
 
 // Generate video map for quick lookups
