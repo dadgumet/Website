@@ -84,6 +84,12 @@ const videosData = {
                 videos: [
                     { id: 'ep13', title: 'Yellow Troubles', stream: 'https://assets.biblebarnyard.com/series/MisfitGrotto/13_s.mp4', download: 'https://assets.biblebarnyard.com/series/MisfitGrotto/13_d.mp4' },
                                    ]
+            },
+            'Episode 14': {
+                emoji: '💠',
+                videos: [
+                    { id: 'ep14', title: 'Swamp Fun', stream: 'https://assets.biblebarnyard.com/series/MisfitGrotto/14_s.mp4', download: 'https://assets.biblebarnyard.com/series/MisfitGrotto/14_d.mp4' },
+                                   ]
             }
         }
     }
@@ -96,8 +102,8 @@ const videosData = {
 // above with its real entry).
 const upcomingRelease = {
     enabled: true,
-    episode: 'Episode 14',
-    date: '21DEC26'
+    episode: 'Episode 15',
+    date: '04JAN2027'
 };
 
 // Generate video map for quick lookups
